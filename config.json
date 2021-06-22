@@ -1,5 +1,5 @@
 {
-  "_name_or_path": "microsoft/mpnet-base",
+  "_name_or_path": "old_models/nli-mpnet-base-v2/0_Transformer",
   "architectures": [
     "MPNetModel"
   ],
@@ -18,6 +18,6 @@
   "num_hidden_layers": 12,
   "pad_token_id": 1,
   "relative_attention_num_buckets": 32,
-  "transformers_version": "4.4.2",
+  "transformers_version": "4.7.0",
   "vocab_size": 30527
 }
