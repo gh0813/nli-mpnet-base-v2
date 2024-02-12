@@ -1,11 +1,12 @@
 ---
-pipeline_tag: sentence-similarity
 license: apache-2.0
+library_name: sentence-transformers
 tags:
 - sentence-transformers
 - feature-extraction
 - sentence-similarity
 - transformers
+pipeline_tag: sentence-similarity
 ---
 
 # sentence-transformers/nli-mpnet-base-v2
