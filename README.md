@@ -74,14 +74,6 @@ print(sentence_embeddings)
 
 
 
-## Evaluation Results
-
-
-
-For an automated evaluation of this model, see the *Sentence Embeddings Benchmark*: [https://seb.sbert.net](https://seb.sbert.net?model_name=sentence-transformers/nli-mpnet-base-v2)
-
-
-
 ## Full Model Architecture
 ```
 SentenceTransformer(
