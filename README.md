@@ -73,7 +73,6 @@ print("Sentence embeddings:")
 print(sentence_embeddings)
 ```
 
-
 ## Usage (Text Embeddings Inference (TEI))
 
 [Text Embeddings Inference (TEI)](https://github.com/huggingface/text-embeddings-inference) is a blazing fast inference solution for text embeddings models.
@@ -96,8 +95,6 @@ curl http://localhost:8080/v1/embeddings \
 ```
 
 Or check the [Text Embeddings Inference API specification](https://huggingface.github.io/text-embeddings-inference/) instead.
-
-
 
 ## Full Model Architecture
 ```
